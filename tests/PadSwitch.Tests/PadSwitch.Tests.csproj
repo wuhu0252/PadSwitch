@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\PadSwitch.Core\PadSwitch.Core.csproj" />
+    <ProjectReference Include="..\..\src\PadSwitch.App\PadSwitch.App.csproj" />
+  </ItemGroup>
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>PadSwitch.Tests</AssemblyName>
+  </PropertyGroup>
+</Project>

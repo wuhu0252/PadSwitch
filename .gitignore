@@ -1,0 +1,10 @@
+.vs/
+.idea/
+.dotnet-home/
+**/bin/
+**/obj/
+artifacts/
+*.user
+*.suo
+*.log
+
