@@ -109,6 +109,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\publish.ps1
 
 Copyright 2026 CongNing-Shi。
 
-本项目使用 Apache License 2.0。允许使用、修改和二次分发，但必须保留许可证、版权声明和 `NOTICE` 文件，明确标注原项目 PadSwitch 与原作者 CongNing-Shi，并在 GitHub/Gitee 仓库创建后附上原项目链接；修改过的文件需要按许可证要求说明变更。不得删除或隐藏这些归属信息。
+本项目使用 Apache License 2.0。允许使用、修改和二次分发，但必须保留许可证、版权声明和 `NOTICE` 文件，明确标注原项目 PadSwitch 与原作者 CongNing-Shi，并附上原项目仓库链接；修改过的文件需要按许可证要求说明变更。不得删除或隐藏这些归属信息。
 
-GitHub 和 Gitee 原项目链接将在仓库创建后补充。
+- GitHub 原项目地址：[https://github.com/wuhu0252/PadSwitch](https://github.com/wuhu0252/PadSwitch)
+- Gitee 原项目地址：待仓库创建后补充

@@ -60,7 +60,9 @@ public sealed class Localizer
             ["Version"] = ("版本 1.0.0", "Version 1.0.0"),
             ["Author"] = ("作者 CongNing-Shi", "Author: CongNing-Shi"),
             ["License"] = ("Apache License 2.0", "Apache License 2.0"),
-            ["SourcePending"] = ("GitHub / Gitee 地址待发布", "GitHub / Gitee links pending"),
+            ["SourcePending"] = (
+                "GitHub：https://github.com/wuhu0252/PadSwitch\nGitee：地址待发布",
+                "GitHub: https://github.com/wuhu0252/PadSwitch\nGitee: link pending"),
             ["Uninstall"] = ("清理并删除 PadSwitch", "Clean up and delete PadSwitch"),
             ["OpenDashboard"] = ("打开仪表盘", "Open dashboard"),
             ["TrayExit"] = ("退出 PadSwitch", "Exit PadSwitch"),

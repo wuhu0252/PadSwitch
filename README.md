@@ -115,6 +115,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the execution flow.
 
 Copyright 2026 CongNing-Shi.
 
-PadSwitch is licensed under the Apache License 2.0. Modified versions and redistributed copies must preserve the license, copyright, and `NOTICE` file, identify PadSwitch and CongNing-Shi as the original project and author, link to the original GitHub or Gitee repository once those links are published, and mark modified files as required by the license.
+PadSwitch is licensed under the Apache License 2.0. Modified versions and redistributed copies must preserve the license, copyright, and `NOTICE` file, identify PadSwitch and CongNing-Shi as the original project and author, link to the original repository, and mark modified files as required by the license.
 
-GitHub and Gitee source links will be added after the repositories are created.
+- Original GitHub repository: [https://github.com/wuhu0252/PadSwitch](https://github.com/wuhu0252/PadSwitch)
+- Original Gitee repository: link pending
